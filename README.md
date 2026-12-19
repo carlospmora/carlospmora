@@ -27,6 +27,11 @@ applying it to real-world problems and building things people can actually use.
 - **Cloud & tools:** AWS, Git, Jupyter
 - **Web & automation:** n8n, Framer
 
+## 🌍 Languages
+
+- Spanish (native)
+- English (currently working towards B2)
+
 ## 📫 Contact
 
 - Email: penalvermoracarlos@gmail.com
