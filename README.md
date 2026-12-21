@@ -1,9 +1,10 @@
 ## Hi, I'm Carlos 👋
 
-I'm a 3rd-year AI Engineering student at the Universidad de Alicante (Spain).
-I've been interested in tech since I was a kid, especially in how it would evolve.
-Now that AI is part of our everyday lives, I decided to study it. I'm curious about
-applying it to real-world problems and building things people can actually use.
+3rd-year AI Engineering student at the University of Alicante.
+I'm always exploring new ideas and technologies, and what I enjoy most is turning
+them into something that actually works, from AI models to websites for local businesses.
+
+Based in Alicante, Spain. Open to AI internships.
 
 ## 🚀 Projects
 
