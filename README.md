@@ -2,7 +2,9 @@
 
 3rd-year AI Engineering student at the University of Alicante.
 I'm always exploring new ideas and technologies, and what I enjoy most is turning
-them into something that actually works, from AI models to websites for local businesses.
+them into something that actually works.
+
+Outside university, I'm building my own small business designing websites for local businesses.
 
 Based in Alicante, Spain. Open to AI internships.
 
